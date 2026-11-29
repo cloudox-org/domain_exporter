@@ -4,7 +4,7 @@
 
 Name: domain_exporter
 Version: 1.25.0
-Release: 1%{?dist}
+Release: 2%{?dist}
 Summary: Prometheus exporter for domain expiration time metrics
 License: MIT
 URL:     https://github.com/caarlos0/domain_exporter
@@ -54,5 +54,8 @@ exit 0
 %{_unitdir}/%{name}.service
 
 %changelog
-* Tue Mar 31 2026 Ivan Garcia <igarcia@cloudox.org> - 1.25.0
+* Sat Nov 28 2026 Ivan Garcia <igarcia@cloudox.org> - 1.25.0-2
+- Publish RPMs as GitHub release assets instead of copying them over SSH
+- Fix spec typos and normalize summary/changelog
+* Tue Mar 31 2026 Ivan Garcia <igarcia@cloudox.org> - 1.25.0-1
 - Initial packaging for the 1.25.0 branch
